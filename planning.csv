@@ -1,0 +1,200 @@
+﻿Membre,Envoi,Message,Fait,Identifiant,Travail,N°,ID commit
+Jawad,3 décembre 2026 16:33 (UTC+1),refactor(rendu): reformater moteur.js,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4cc2ad1,03/12 14:00–16:30,51,4cc2ad1
+Jawad,3 décembre 2026 21:23 (UTC+1),refactor(calcul): reformater les matrices,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4d4c326,03/12 19:30–21:20,52,4d4c326
+Josua,4 décembre 2026 11:15 (UTC+1),refactor(calcul): écrire les équations DLT dans homographie.js,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/1b5507f,03/12 19:30–21:25,53,1b5507f
+Saban,4 décembre 2026 11:30 (UTC+1),refactor(serveur): simplifier l'en-tête du serveur,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a2cddbf,03/12 20:00–21:40,54,a2cddbf
+Jawad,4 décembre 2026 11:50 (UTC+1),refactor(rendu): reformater les shaders,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/26d43dd,04/12 09:30–11:40,55,26d43dd
+Jawad,5 décembre 2026 12:21 (UTC+1),refactor(calcul): reformater la géométrie et les outils de test,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/efe67ed,05/12 10:15–12:15,56,efe67ed
+Saban,5 décembre 2026 17:01 (UTC+1),refactor(temps-reel): simplifier le temps réel et les sorties,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/d121908,03/12 21:40–23:30,57,d121908
+Jawad,5 décembre 2026 21:40 (UTC+1),"refactor(affichage): simplifier l'état, les modes et la socket",Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/eb3aca6,05/12 17:05–19:00,58,eb3aca6
+Jawad,6 décembre 2026 16:33 (UTC+1),refactor(calcul): simplifier la projection,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f26895d,06/12 14:00–16:30,59,f26895d
+Josua,6 décembre 2026 16:40 (UTC+1),refactor(calibrage): reformater le calcul des homographies des murs,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f016c70,03/12 21:35–23:30,60,f016c70
+Josua,6 décembre 2026 16:59 (UTC+1),refactor(affichage): revoir la page d'affichage,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/de71daa,04/12 19:20–20:35,61,de71daa
+Josua,6 décembre 2026 17:33 (UTC+1),refactor(calibrage): revoir la caméra et la détection,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/9e18ab8,04/12 20:55–23:00,62,9e18ab8
+Othmane,6 décembre 2026 17:44 (UTC+1),refactor(calibrage): revoir la saisie des points et l'envoi,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/62b1864,06/12 14:20–16:30,63,62b1864
+Josua,6 décembre 2026 18:41 (UTC+1),refactor(calibrage): reformater le calibrage auto et le chargement d'OpenCV,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/031a74b,05/12 14:40–16:50,64,031a74b
+Josua,6 décembre 2026 20:30 (UTC+1),refactor(aruco): raccourcir le message d'erreur du dessin des marqueurs,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/05b988d,05/12 17:10–19:00,65,05b988d
+Josua,6 décembre 2026 21:14 (UTC+1),refactor(calibrage): simplifier le dessin et l'état du calibrage,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/3fc3d7c,05/12 20:40–23:30,66,3fc3d7c
+Othmane,6 décembre 2026 23:03 (UTC+1),refactor(calibrage): reformater la page de calibrage,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/6af3525,06/12 16:50–19:00,67,6af3525
+Jawad,7 décembre 2026 08:40 (UTC+1),refactor(sources): simplifier le choix des sources,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4f6adea,06/12 21:40–23:00,68,4f6adea
+Saban,7 décembre 2026 14:00 (UTC+1),docs: retirer le dossier docs,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/745e70c,04/12 19:00–19:50,69,745e70c
+Josua,7 décembre 2026 14:05 (UTC+1),feat(calcul): ranger les marqueurs vus dans leur mur,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/40bbd8b,06/12 14:05–17:05,70,40bbd8b
+Josua,7 décembre 2026 14:27 (UTC+1),test(calcul): tester le rangement des marqueurs par mur,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/89cb371,06/12 17:25–19:00,71,89cb371
+Josua,7 décembre 2026 16:13 (UTC+1),fix(calibrage): exiger 5 marqueurs cohérents par mur,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/0811738,06/12 20:50–23:00,72,0811738
+Josua,7 décembre 2026 22:53 (UTC+1),test(calibrage): tester le calcul des homographies des deux murs,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/0c0464a,07/12 14:25–18:00,73,0c0464a
+Othmane,7 décembre 2026 23:01 (UTC+1),refactor(calibrage): garder la croix de visée et enlever la loupe,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/bfd1c52,06/12 20:45–22:20,74,bfd1c52
+Othmane,7 décembre 2026 23:33 (UTC+1),refactor(calibrage): ne plus écrire le nombre de points en dur dans la saisie,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/6aa9abc,06/12 22:35–23:00,75,6aa9abc
+Othmane,7 décembre 2026 23:52 (UTC+1),feat(calibrage): prévenir quand la taille du projecteur change,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/712e849,07/12 14:05–14:35,76,712e849
+Jawad,10 décembre 2026 11:41 (UTC+1),feat(calcul): pouvoir projeter sur un seul des deux murs,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/dda5f24,07/12 19:45–21:05,77,dda5f24
+Jawad,10 décembre 2026 12:56 (UTC+1),"feat(rendu): corriger teinte, saturation et contraste dans le shader",Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/5a735ff,07/12 21:15–23:30,78,5a735ff
+Saban,10 décembre 2026 13:53 (UTC+1),build(app): ajouter better-sqlite3 et express-session,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f0220cc,04/12 19:50–20:30,79,f0220cc
+Saban,10 décembre 2026 15:17 (UTC+1),feat(serveur): créer la base SQLite au démarrage,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/9ed60d6,04/12 20:35–23:00,80,9ed60d6
+Saban,10 décembre 2026 17:17 (UTC+1),feat(acces): gérer les comptes avec un mot de passe haché,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e6bdc6a,05/12 15:55–19:00,81,e6bdc6a
+Saban,10 décembre 2026 20:25 (UTC+1),test(acces): tester la création des comptes et la connexion,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ff8a8f0,07/12 14:40–16:45,82,ff8a8f0
+Saban,11 décembre 2026 10:54 (UTC+1),feat(outils): créer un compte de la régie en ligne de commande,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/d0c4539,05/12 20:35–23:30,83,d0c4539
+Saban,11 décembre 2026 12:12 (UTC+1),feat(acces): ajouter les gardiens des pages et de l'api,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f27711f,06/12 15:20–16:50,84,f27711f
+Saban,11 décembre 2026 13:27 (UTC+1),feat(serveur): protéger la régie et le calibrage par une session,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8d707f7,06/12 17:00–19:00,85,8d707f7
+Othmane,11 décembre 2026 14:23 (UTC+1),feat(acces): ajouter les routes de connexion et de déconnexion,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/d41aa09,07/12 19:30–21:50,86,d41aa09
+Othmane,11 décembre 2026 16:09 (UTC+1),feat(temps-reel): réserver les ordres aux pages connectées,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/906a301,06/12 19:15–20:30,87,906a301
+Othmane,11 décembre 2026 17:30 (UTC+1),build(app): servir les polices IBM Plex et les icônes Phosphor,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/fb80ca8,07/12 21:55–22:35,88,fb80ca8
+Othmane,11 décembre 2026 20:09 (UTC+1),feat(style): ajouter la feuille de style des pages de gestion,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f4fb582,08/12 18:30–21:55,89,f4fb582
+Othmane,12 décembre 2026 11:37 (UTC+1),feat(connexion): ajouter la page de connexion,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f346859,09/12 08:00–10:35,90,f346859
+Othmane,12 décembre 2026 12:41 (UTC+1),feat(calibrage): renvoyer vers la connexion quand la session a expiré,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/2ad2ea4,09/12 10:45–11:20,91,2ad2ea4
+Josua,12 décembre 2026 13:44 (UTC+1),feat(calibrage): ranger le calibrage de chaque sortie dans la base,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/9937459,08/12 21:30–23:30,92,9937459
+Josua,12 décembre 2026 14:50 (UTC+1),test(calibrage): tester l'enregistrement du calibrage dans la base,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/71d85a3,09/12 14:20–15:30,93,71d85a3
+Josua,12 décembre 2026 17:04 (UTC+1),feat(calibrage): ajouter les routes du calibrage,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/28bcb82,09/12 15:45–18:00,94,28bcb82
+Saban,12 décembre 2026 20:15 (UTC+1),refactor(serveur): lire et enregistrer le calibrage dans la base,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/af53625,07/12 16:45–18:00,95,af53625
+Saban,13 décembre 2026 11:06 (UTC+1),feat(serveur): garder l'état et le dernier ordre de chaque sortie,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/d0f38be,07/12 19:55–23:30,96,d0f38be
+Saban,13 décembre 2026 12:34 (UTC+1),test(serveur): tester l'état des sorties,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/47bf79f,09/12 15:50–18:00,97,47bf79f
+Saban,13 décembre 2026 13:56 (UTC+1),feat(temps-reel): relayer les ordres de la régie vers les affichages,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/52234a3,09/12 20:35–23:30,98,52234a3
+Jawad,13 décembre 2026 15:11 (UTC+1),feat(temps-reel): garder ce que chaque affichage dit montrer,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/79ca530,09/12 11:05–12:00,99,79ca530
+Othmane,13 décembre 2026 16:58 (UTC+1),feat(calibrage): prévenir la régie quand un calibrage est enregistré,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/82af131,09/12 11:30–11:55,100,82af131
+Saban,13 décembre 2026 19:54 (UTC+1),"feat(affichage): obéir au lancement et à l'arrêt, remonter l'état",Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/704ba7d,10/12 20:00–23:00,101,704ba7d
+Othmane,14 décembre 2026 11:02 (UTC+1),feat(style): ajouter la barre du haut et le tableau de bord,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/2190ace,09/12 20:30–23:30,102,2190ace
+Othmane,14 décembre 2026 11:48 (UTC+1),feat(regie): ajouter les petits outils partagés de la régie,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/32e52ed,10/12 21:00–23:00,103,32e52ed
+Othmane,14 décembre 2026 13:25 (UTC+1),feat(regie): refaire la page de la régie avec le tableau de bord,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/0234840,12/12 10:35–12:30,104,0234840
+Othmane,14 décembre 2026 14:53 (UTC+1),"feat(regie): lancer et arrêter la projection, voir l'état des sorties",Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/150eac5,12/12 14:30–16:45,105,150eac5
+Othmane,14 décembre 2026 16:18 (UTC+1),feat(regie): afficher le compte connecté et se déconnecter,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ab845ad,12/12 17:35–18:30,106,ab845ad
+Josua,14 décembre 2026 17:42 (UTC+1),fix(ci): ne plus compiler better-sqlite3 dans l'image Docker,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8550bc7,14/12 17:25–17:40,107,8550bc7
+Josua,14 décembre 2026 17:58 (UTC+1),feat(medias): ranger les vidéos du dossier media dans la base,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a547a80,09/12 20:00–23:30,108,a547a80
+Josua,14 décembre 2026 19:59 (UTC+1),feat(medias): retrouver au démarrage les vidéos copiées à la main,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4914750,12/12 15:15–16:40,109,4914750
+Josua,15 décembre 2026 11:01 (UTC+1),feat(medias): vérifier le contenu et le nom des vidéos envoyées,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/6eed517,12/12 16:55–19:00,110,6eed517
+Josua,15 décembre 2026 12:09 (UTC+1),test(medias): tester la vérification et la synchronisation des vidéos,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ae8d276,12/12 21:20–23:30,111,ae8d276
+Saban,15 décembre 2026 13:46 (UTC+1),feat(medias): choisir la vidéo montrée par chaque sortie,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/c9e49a6,12/12 21:25–22:40,112,c9e49a6
+Saban,15 décembre 2026 15:41 (UTC+1),test(medias): tester le choix de la vidéo de chaque sortie,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/9386a50,12/12 22:40–23:30,113,9386a50
+Saban,15 décembre 2026 17:47 (UTC+1),feat(medias): ajouter les routes des vidéos et de la place libre,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a1de468,13/12 10:30–12:30,114,a1de468
+Saban,15 décembre 2026 20:37 (UTC+1),build(app): ajouter multer,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4056d47,13/12 14:05–14:45,115,4056d47
+Josua,16 décembre 2026 11:17 (UTC+1),feat(medias): recevoir les vidéos envoyées depuis la régie,Yes,https://github.com/Fabbulus30/cryptoportiques-josua/commit/6bcec9c,13/12 14:00–15:50,116,6bcec9c
+Josua,16 décembre 2026 12:17 (UTC+1),feat(medias): supprimer une vidéo qui n'est plus diffusée,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/380fff4,13/12 16:00–17:45,117,380fff4
+Saban,16 décembre 2026 13:30 (UTC+1),feat(temps-reel): envoyer à chaque affichage la vidéo choisie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/85b7484,13/12 16:40–18:00,118,85b7484
+Jawad,16 décembre 2026 14:36 (UTC+1),feat(affichage): charger la vidéo choisie par la régie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/276656d,09/12 20:30–23:30,119,276656d
+Jawad,16 décembre 2026 16:44 (UTC+1),perf(affichage): libérer l'ancienne vidéo avant d'en charger une autre,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/c307c83,12/12 11:30–12:30,120,c307c83
+Othmane,16 décembre 2026 20:46 (UTC+1),feat(regie): ajouter les constructeurs d'éléments et l'appel à l'api,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/d234776,13/12 15:35–19:00,121,d234776
+Othmane,17 décembre 2026 11:24 (UTC+1),feat(style): styler l'aperçu et la fenêtre des médias,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/08b518a,13/12 20:40–22:40,122,08b518a
+Jawad,17 décembre 2026 12:12 (UTC+1),feat(regie): montrer les vidéos et la place libre sur le disque,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/0b0642b,12/12 15:00–19:00,123,0b0642b
+Jawad,17 décembre 2026 13:00 (UTC+1),feat(regie): ajouter le bloc des médias au tableau de bord,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/0928a14,13/12 15:40–19:00,124,0928a14
+Jawad,17 décembre 2026 13:59 (UTC+1),feat(regie): envoyer des vidéos avec une barre de progression,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/225e47f,14/12 08:00–12:00,125,225e47f
+Jawad,17 décembre 2026 15:31 (UTC+1),feat(regie): déposer les vidéos par glisser-déposer,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e7939a0,14/12 20:00–21:10,126,e7939a0
+Jawad,17 décembre 2026 17:44 (UTC+1),feat(regie): gérer les vidéos dans une fenêtre,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f82bb10,16/12 08:00–12:00,127,f82bb10
+Saban,17 décembre 2026 19:48 (UTC+1),feat(dispositifs): ajouter les tables des salles et des projecteurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4721399,14/12 11:00–12:00,128,4721399
+Saban,18 décembre 2026 10:57 (UTC+1),"feat(dispositifs): créer, lister et supprimer les dispositifs",No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/3fb4601,14/12 14:55–18:00,129,3fb4601
+Saban,18 décembre 2026 12:41 (UTC+1),feat(dispositifs): ajouter et retirer les projecteurs d'un dispositif,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/7f730d0,14/12 20:50–22:05,130,7f730d0
+Saban,18 décembre 2026 13:38 (UTC+1),feat(dispositifs): renommer un dispositif ou un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/42e0797,14/12 22:25–23:30,131,42e0797
+Josua,18 décembre 2026 15:36 (UTC+1),test(dispositifs): tester les dispositifs et leurs projecteurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/c100863,16/12 08:45–12:00,132,c100863
+Saban,18 décembre 2026 17:48 (UTC+1),feat(dispositifs): ajouter les routes des dispositifs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/76ede16,15/12 20:35–23:00,133,76ede16
+Saban,18 décembre 2026 20:24 (UTC+1),feat(dispositifs): ajouter les routes des projecteurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/d86c8b2,16/12 14:50–16:20,134,d86c8b2
+Saban,19 décembre 2026 11:06 (UTC+1),feat(temps-reel): montrer dans la régie les projecteurs des dispositifs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e8e1e34,16/12 16:25–18:00,135,e8e1e34
+Othmane,19 décembre 2026 12:26 (UTC+1),feat(style): styler les dispositifs et les cartes des projecteurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8028794,14/12 22:10–23:30,136,8028794
+Othmane,19 décembre 2026 13:59 (UTC+1),feat(regie): ajouter la carte de chaque projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/22e97c3,15/12 19:50–23:00,137,22e97c3
+Othmane,19 décembre 2026 15:36 (UTC+1),feat(regie): calibrer ou ouvrir l'affichage depuis la carte d'un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ddcbb44,16/12 17:20–18:00,138,ddcbb44
+Jawad,19 décembre 2026 17:40 (UTC+1),feat(regie): construire le bloc d'un dispositif,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/b3e9ae6,16/12 20:30–23:30,139,b3e9ae6
+Othmane,19 décembre 2026 20:45 (UTC+1),feat(regie): afficher les dispositifs et leurs projecteurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/1def91e,16/12 20:25–23:30,140,1def91e
+Jawad,20 décembre 2026 10:58 (UTC+1),feat(calibrage): recalculer la projection à partir des réglages,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8fab3d2,17/12 14:00–18:00,141,8fab3d2
+Jawad,20 décembre 2026 12:27 (UTC+1),test(calibrage): tester le recalcul de la projection,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/18a4028,18/12 08:00–10:40,142,18a4028
+Saban,20 décembre 2026 13:56 (UTC+1),feat(temps-reel): appliquer les réglages et la grille demandés par la régie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/51d2f6d,18/12 09:45–11:05,143,51d2f6d
+Josua,20 décembre 2026 15:30 (UTC+1),feat(calibrage): garder les murs projetés et le rendu dans le calibrage,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/7d46bc5,18/12 11:15–12:00,144,7d46bc5
+Othmane,20 décembre 2026 17:13 (UTC+1),feat(style): styler les boutons segmentés et les curseurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/3a79929,18/12 08:50–09:25,145,3a79929
+Othmane,20 décembre 2026 19:10 (UTC+1),feat(regie): ajouter les curseurs et les boutons segmentés,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/17e5b2c,18/12 09:30–12:00,146,17e5b2c
+Othmane,20 décembre 2026 20:46 (UTC+1),feat(regie): régler la projection depuis la carte d'un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8c4d68d,18/12 16:20–18:00,147,8c4d68d
+Othmane,21 décembre 2026 11:39 (UTC+1),feat(regie): montrer la grille de test depuis la carte,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/89cbf95,18/12 21:25–21:50,148,89cbf95
+Jawad,21 décembre 2026 13:37 (UTC+1),feat(calcul): calculer la vitesse de chaque calque et la mémoire d'un groupe,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e5ca217,21/12 09:30–11:45,149,e5ca217
+Jawad,21 décembre 2026 16:49 (UTC+1),test(calcul): tester la vitesse des calques selon leur place,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4c01216,21/12 14:15–15:05,150,4c01216
+Josua,21 décembre 2026 18:56 (UTC+1),feat(base): ajouter les tables des groupes de calques,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/021c03a,21/12 10:55–12:30,151,021c03a
+Josua,21 décembre 2026 21:02 (UTC+1),feat(calques): créer et lister les groupes de calques,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/bb2ca2b,21/12 15:20–19:00,152,bb2ca2b
+Josua,22 décembre 2026 18:45 (UTC+1),feat(calques): lire la taille d'une image PNG ou JPG dans son en-tête,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/92dc98c,22/12 14:00–18:00,153,92dc98c
+Saban,22 décembre 2026 19:22 (UTC+1),feat(calques): ajouter et retirer les images d'un groupe,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/38d7d6b,21/12 10:05–12:30,154,38d7d6b
+Saban,22 décembre 2026 19:47 (UTC+1),feat(calques): renommer un groupe et changer sa vitesse,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/2c62bba,21/12 15:00–16:45,155,2c62bba
+Josua,22 décembre 2026 20:17 (UTC+1),test(calques): tester les groupes et les cas refusés,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/96dad56,22/12 09:40–11:20,156,96dad56
+Saban,22 décembre 2026 20:51 (UTC+1),feat(calques): monter ou descendre un calque dans son groupe,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/5b02074,21/12 16:55–19:00,157,5b02074
+Josua,22 décembre 2026 21:44 (UTC+1),feat(medias): choisir un groupe de calques pour une sortie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e0b43b9,21/12 20:40–23:00,158,e0b43b9
+Josua,23 décembre 2026 16:41 (UTC+1),feat(calques): refuser de supprimer un groupe encore diffusé,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/791fae6,23/12 14:10–15:45,159,791fae6
+Saban,23 décembre 2026 17:23 (UTC+1),feat(temps-reel): envoyer les groupes de calques à la régie et aux affichages,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/63ba702,21/12 22:30–23:30,160,63ba702
+Josua,23 décembre 2026 19:51 (UTC+1),feat(calques): ajouter les routes des groupes de calques,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a4e1bcc,23/12 16:30–19:10,161,a4e1bcc
+Josua,23 décembre 2026 20:21 (UTC+1),feat(calques): recevoir les images d'un groupe,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/aec9e31,23/12 09:40–12:50,162,aec9e31
+Josua,23 décembre 2026 20:58 (UTC+1),feat(calques): déplacer et supprimer un calque depuis la régie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/04f052d,22/12 20:40–22:15,163,04f052d
+Jawad,23 décembre 2026 21:27 (UTC+1),feat(sources): faire défiler les calques dans une seule texture,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/5bb0a09,22/12 21:50–23:30,164,5bb0a09
+Jawad,23 décembre 2026 21:57 (UTC+1),feat(rendu): redessiner à chaque image une source animée,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/247d95c,23/12 09:45–10:15,165,247d95c
+Jawad,24 décembre 2026 10:58 (UTC+1),feat(affichage): charger le groupe de calques choisi par la régie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/af2c623,23/12 10:20–12:30,166,af2c623
+Othmane,24 décembre 2026 11:51 (UTC+1),feat(style): styler les groupes de calques,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/1528708,22/12 10:00–12:30,167,1528708
+Othmane,24 décembre 2026 13:10 (UTC+1),feat(regie): montrer les groupes de calques dans le bloc des médias,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/240fadd,22/12 15:25–19:00,168,240fadd
+Jawad,24 décembre 2026 14:09 (UTC+1),feat(regie): charger des calques depuis le tableau de bord,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/02c07d5,23/12 16:15–19:00,169,02c07d5
+Jawad,24 décembre 2026 15:41 (UTC+1),feat(regie): construire la ligne d'un calque,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4e62e94,23/12 21:20–23:30,170,4e62e94
+Jawad,24 décembre 2026 18:26 (UTC+1),feat(regie): montrer le groupe ouvert et ses calques,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f0d14fc,24/12 14:10–16:35,171,f0d14fc
+Jawad,24 décembre 2026 21:11 (UTC+1),feat(regie): supprimer un groupe et régler sa vitesse,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8457c3b,24/12 09:40–11:20,172,8457c3b
+Jawad,25 décembre 2026 15:35 (UTC+1),feat(regie): déposer des images dans le groupe ouvert,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/191d902,25/12 14:10–14:55,173,191d902
+Othmane,25 décembre 2026 16:29 (UTC+1),feat(regie): ajouter l'onglet des groupes de calques à la fenêtre des médias,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ec6b405,23/12 15:00–19:00,174,ec6b405
+Othmane,25 décembre 2026 17:21 (UTC+1),feat(regie): choisir un groupe de calques depuis la carte d'un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/810caaa,23/12 21:50–23:30,175,810caaa
+Josua,25 décembre 2026 18:13 (UTC+1),feat(base): garder la distance réglée de chaque calque,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/fe2ae37,25/12 14:10–15:50,176,fe2ae37
+Josua,25 décembre 2026 19:48 (UTC+1),feat(calcul): tenir compte de la distance réglée dans la vitesse,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/9e9c573,25/12 16:30–17:40,177,9e9c573
+Josua,25 décembre 2026 21:20 (UTC+1),test(calques): tester la distance réglée à la main,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/b4e6fe3,25/12 09:40–11:40,178,b4e6fe3
+Saban,26 décembre 2026 10:57 (UTC+1),feat(calques): régler la distance d'un calque depuis la régie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f3b77fe,22/12 09:55–10:55,179,f3b77fe
+Jawad,26 décembre 2026 16:30 (UTC+1),feat(regie): régler la distance de chaque calque,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/81ffbae,26/12 14:10–15:30,180,81ffbae
+Saban,26 décembre 2026 17:27 (UTC+1),feat(base): ajouter la table des saisons du planning,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/4bf8a9f,22/12 10:55–12:30,181,4bf8a9f
+Saban,26 décembre 2026 18:00 (UTC+1),feat(planning): dire si la projection doit tourner à un moment donné,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/37d6831,22/12 15:00–19:00,182,37d6831
+Josua,26 décembre 2026 18:45 (UTC+1),test(planning): tester les saisons et les heures d'ouverture,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/34fbd2a,26/12 13:10–16:30,183,34fbd2a
+Saban,26 décembre 2026 19:47 (UTC+1),feat(planning): trouver le prochain lancement ou arrêt,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ae2f98d,23/12 16:25–19:00,184,ae2f98d
+Saban,26 décembre 2026 21:18 (UTC+1),feat(planning): vérifier les saisons envoyées par le formulaire,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/292724d,23/12 20:40–23:30,185,292724d
+Saban,27 décembre 2026 19:41 (UTC+1),feat(planning): lancer et arrêter les sorties aux heures prévues,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/16e68b1,27/12 15:00–19:00,186,16e68b1
+Josua,27 décembre 2026 20:04 (UTC+1),test(planning): tester le planificateur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/afc96d3,27/12 14:10–16:40,187,afc96d3
+Saban,27 décembre 2026 20:40 (UTC+1),feat(planning): donner les horaires des prochains jours,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/576d1c0,27/12 14:10–15:00,188,576d1c0
+Saban,27 décembre 2026 21:08 (UTC+1),feat(planning): ajouter les routes du planning,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/9539716,27/12 09:40–13:30,189,9539716
+Saban,27 décembre 2026 21:39 (UTC+1),feat(planning): démarrer le planificateur avec le serveur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/db25f4a,26/12 14:10–18:00,190,db25f4a
+Othmane,27 décembre 2026 22:12 (UTC+1),feat(style): styler le planning et la ligne des 24 h,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e93ff66,26/12 16:00–19:00,191,e93ff66
+Othmane,28 décembre 2026 11:17 (UTC+1),feat(planning): charger les saisons dans la page du planning,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/750706a,27/12 15:00–19:00,192,750706a
+Othmane,28 décembre 2026 19:40 (UTC+1),feat(planning): ajouter la page du planning,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/0d6f26a,28/12 15:25–19:00,193,0d6f26a
+Jawad,28 décembre 2026 20:08 (UTC+1),feat(planning): lister les saisons,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/7d6fe5e,28/12 15:45–19:00,194,7d6fe5e
+Jawad,28 décembre 2026 20:29 (UTC+1),feat(planning): ajouter une saison depuis la page,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e576125,28/12 09:40–13:00,195,e576125
+Jawad,28 décembre 2026 21:17 (UTC+1),feat(planning): montrer les 7 prochains jours,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/e0789ae,27/12 20:40–23:35,196,e0789ae
+Jawad,28 décembre 2026 21:55 (UTC+1),feat(planning): couper ou réactiver le planning,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/5e66158,27/12 14:10–16:10,197,5e66158
+Saban,29 décembre 2026 16:46 (UTC+1),feat(dispositifs): choisir ce que montre une salle à l'ouverture,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/d2e091b,29/12 14:10–15:50,198,d2e091b
+Saban,29 décembre 2026 18:52 (UTC+1),feat(dispositifs): changer le contenu d'ouverture depuis la régie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/260edaf,29/12 16:30–17:55,199,260edaf
+Othmane,29 décembre 2026 19:21 (UTC+1),feat(regie): choisir le contenu d'ouverture d'un dispositif,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/6ed5b59,29/12 10:40–12:30,200,6ed5b59
+Josua,29 décembre 2026 19:52 (UTC+1),feat(planning): laisser une saison imposer sa vidéo à toutes les salles,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/b46c13a,29/12 14:10–16:45,201,b46c13a
+Josua,29 décembre 2026 20:33 (UTC+1),feat(planning): recevoir le contenu imposé par une saison,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/5ee6e5b,29/12 09:40–11:00,202,5ee6e5b
+Othmane,29 décembre 2026 21:06 (UTC+1),feat(planning): choisir la vidéo ou les calques d'une saison,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a0474b5,29/12 15:15–19:00,203,a0474b5
+Othmane,29 décembre 2026 21:42 (UTC+1),feat(regie): écrire les heures du planning en clair,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/6cd95ab,28/12 20:40–23:00,204,6cd95ab
+Othmane,30 décembre 2026 19:45 (UTC+1),feat(regie): montrer les horaires de la semaine,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/587a4ae,30/12 15:20–19:00,205,587a4ae
+Othmane,30 décembre 2026 20:10 (UTC+1),feat(regie): montrer l'état du planning dans le tableau de bord,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/83fbf9a,30/12 09:40–13:40,206,83fbf9a
+Jawad,30 décembre 2026 20:38 (UTC+1),feat(sorties): retenir l'écran noir de chaque sortie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/2a0ef36,30/12 14:10–15:40,207,2a0ef36
+Jawad,30 décembre 2026 21:06 (UTC+1),feat(temps-reel): envoyer l'écran noir aux affichages,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/13e3c95,30/12 16:30–17:30,208,13e3c95
+Jawad,30 décembre 2026 21:31 (UTC+1),feat(affichage): passer au noir sans arrêter la vidéo,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/cc4e6d9,30/12 09:40–10:15,209,cc4e6d9
+Jawad,30 décembre 2026 22:15 (UTC+1),feat(regie): mettre tout au noir depuis le tableau de bord,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/3d8d31c,30/12 10:50–11:25,210,3d8d31c
+Othmane,31 décembre 2026 16:03 (UTC+1),feat(regie): mettre un projecteur au noir depuis sa carte,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/184f8a1,31/12 14:10–15:05,211,184f8a1
+Saban,31 décembre 2026 16:57 (UTC+1),feat(temps-reel): envoyer le message de sécurité à tous les affichages,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/99a5fa4,31/12 14:10–15:30,212,99a5fa4
+Jawad,31 décembre 2026 17:56 (UTC+1),feat(affichage): afficher le message de sécurité par-dessus la projection,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a9dff2a,31/12 14:10–15:45,213,a9dff2a
+Jawad,31 décembre 2026 19:56 (UTC+1),feat(regie): écrire et retirer le message de sécurité,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/b2fce66,31/12 16:30–19:00,214,b2fce66
+Saban,31 décembre 2026 21:21 (UTC+1),feat(alertes): repérer les affichages en panne ou bloqués,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/22049eb,31/12 16:30–20:30,215,22049eb
+Saban,31 décembre 2026 22:11 (UTC+1),test(alertes): tester la surveillance des affichages,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/18c3375,31/12 09:40–12:40,216,18c3375
+Saban,1 janvier 2027 16:06 (UTC+1),feat(temps-reel): surveiller les affichages toutes les 10 s,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/7b4ec2c,01/01 14:10–15:15,217,7b4ec2c
+Othmane,1 janvier 2027 17:04 (UTC+1),feat(regie): montrer un voyant et une alerte par projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/7046c3b,01/01 14:10–16:15,218,7046c3b
+Josua,1 janvier 2027 17:45 (UTC+1),feat(dispositifs): retenir si le son est actif sur un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/2b009e0,01/01 14:10–15:25,219,2b009e0
+Josua,1 janvier 2027 18:24 (UTC+1),feat(temps-reel): couper ou remettre le son d'un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/b8ecbf1,01/01 16:30–17:35,220,b8ecbf1
+Jawad,1 janvier 2027 19:17 (UTC+1),feat(affichage): jouer le son de la vidéo quand la régie le demande,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ccf10df,01/01 14:10–17:10,221,ccf10df
+Othmane,1 janvier 2027 20:01 (UTC+1),feat(regie): couper le son depuis la carte d'un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ab6331a,01/01 16:30–17:30,222,ab6331a
+Jawad,1 janvier 2027 22:00 (UTC+1),feat(serveur): donner l'heure du serveur aux affichages,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/7622579,01/01 20:40–21:10,223,7622579
+Jawad,2 janvier 2027 18:10 (UTC+1),feat(calcul): calculer le rattrapage de la vidéo sur l'heure du serveur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/6486b66,02/01 14:10–17:20,224,6486b66
+Jawad,2 janvier 2027 18:35 (UTC+1),test(calcul): tester le rattrapage de la vidéo,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ac9a2b3,02/01 09:40–11:45,225,ac9a2b3
+Jawad,2 janvier 2027 19:13 (UTC+1),feat(affichage): caler la vidéo sur l'heure du serveur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/34a2977,01/01 09:40–12:10,226,34a2977
+Josua,2 janvier 2027 19:57 (UTC+1),feat(calibrage): ajouter la luminosité aux réglages de la projection,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/caa541b,02/01 14:10–14:55,227,caa541b
+Jawad,2 janvier 2027 21:41 (UTC+1),feat(rendu): appliquer la luminosité en dernier dans le shader,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a039e55,02/01 20:40–21:10,228,a039e55
+Othmane,2 janvier 2027 22:15 (UTC+1),feat(regie): régler la luminosité depuis la carte d'un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/c20e257,02/01 14:10–14:50,229,c20e257
+Othmane,3 janvier 2027 18:16 (UTC+1),feat(calibrage): envoyer à la régie la date du dernier calibrage,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/7f8cd09,03/01 16:30–17:20,230,7f8cd09
+Othmane,3 janvier 2027 18:51 (UTC+1),feat(regie): afficher la date du dernier calibrage d'un projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/cab3a59,03/01 10:50–12:10,231,cab3a59
+Jawad,3 janvier 2027 21:41 (UTC+1),feat(temps-reel): signaler les affichages d'une sortie sans projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a0a3159,03/01 20:40–21:10,232,a0a3159
+Othmane,3 janvier 2027 21:59 (UTC+1),feat(regie): prévenir quand un affichage n'a pas de projecteur,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8ecebd7,02/01 20:40–22:00,233,8ecebd7
+Saban,3 janvier 2027 22:14 (UTC+1),feat(serveur): lire les réglages du poste dans un fichier .env,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/f6f5947,03/01 14:10–15:05,234,f6f5947
+Josua,3 janvier 2027 22:26 (UTC+1),style(calibrage): passer la page en sombre avec les polices de la régie,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/28be273,03/01 14:10–16:50,235,28be273
+Josua,4 janvier 2027 12:42 (UTC+1),style(calibrage): revoir la barre de titre et l'état de l'affichage,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8696cf2,04/01 09:40–11:10,236,8696cf2
+Othmane,4 janvier 2027 20:42 (UTC+1),style(calibrage): revoir les deux colonnes de la page de calibrage,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/a01eb57,04/01 16:30–20:15,237,a01eb57
+Josua,4 janvier 2027 21:02 (UTC+1),style(calibrage): revoir les étapes et les boutons,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/77e371b,03/01 20:40–23:00,238,77e371b
+Josua,4 janvier 2027 21:26 (UTC+1),style(calibrage): revoir le journal et passer en une colonne sur petit écran,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/367f6cb,03/01 09:40–12:10,239,367f6cb
+Jawad,4 janvier 2027 21:46 (UTC+1),feat(calcul): tirer le calibrage de chaque projecteur des points de la salle,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/12e827b,03/01 09:40–11:00,240,12e827b
+Jawad,4 janvier 2027 22:05 (UTC+1),test(calcul): tester le calibrage d'une salle à un ou deux projecteurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/2396111,03/01 14:10–15:00,241,2396111
+Othmane,4 janvier 2027 22:24 (UTC+1),feat(calibrage): ajouter la page de calibrage de la salle,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/2e68252,03/01 14:10–15:25,242,2e68252
+Saban,5 janvier 2027 11:37 (UTC+1),feat(calibrage): brancher la page de la salle sur les affichages de ses projecteurs,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/db42ef9,03/01 09:40–10:25,243,db42ef9
+Othmane,5 janvier 2027 12:49 (UTC+1),feat(calibrage): calibrer les projecteurs de la salle chacun leur tour,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/ae623f4,03/01 09:40–10:40,244,ae623f4
+Josua,5 janvier 2027 14:31 (UTC+1),feat(calibrage): inverser les projecteurs gauche et droite de la salle,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/47e0d5c,04/01 14:10–15:00,245,47e0d5c
+Saban,5 janvier 2027 16:10 (UTC+1),feat(calibrage): enregistrer le calibrage de chaque projecteur de la salle,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/8082006,04/01 14:10–14:45,246,8082006
+Josua,5 janvier 2027 17:19 (UTC+1),feat(calibrage): reprendre les points de la salle et voir si la caméra a bougé,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/84ddfe5,04/01 16:30–17:42,247,84ddfe5
+Othmane,5 janvier 2027 19:22 (UTC+1),feat(regie): calibrer la salle depuis le bloc d'un dispositif,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/b668917,04/01 14:10–14:55,248,b668917
+Saban,6 janvier 2027 18:40 (UTC+1),docs(readme): réécrire le README,No,https://github.com/Fabbulus30/cryptoportiques-josua/commit/9aabded,06/01 14:20–18:00,249,9aabded

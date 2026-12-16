@@ -110,18 +110,7 @@ def annonce(planning, faits):
     ligne = next((l for l in planning if int(l["N°"]) not in faits), None)
     if ligne is None:
         return FIN
-    return (
-        f"<@{MEMBRES[ligne['Membre'].strip()]}>, à toi : commit n°{int(ligne['N°'])} `{ligne['Message']}`\n"
-        "```bash\n"
-        f"ID={ligne['ID commit'].strip()[-7:]}\n"
-        "git pull --ff-only &&\n"
-        "git fetch source &&\n"
-        "git cherry-pick $ID &&\n"
-        "git commit --amend --reset-author --no-edit &&\n"
-        "git --no-pager log -2 --format='%an | %ad | %s'\n"
-        "```\n"
-        "Vérifie ton nom et le message, puis `git push`."
-    )
+    return f"<@{MEMBRES[ligne['Membre'].strip()]}>, c'est à toi : commit n°{int(ligne['N°'])}"
 
 
 def poster(contenu):

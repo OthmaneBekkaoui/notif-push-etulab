@@ -44,8 +44,7 @@ class Correspondance(unittest.TestCase):
 
     def test_annonce(self):
         texte = notif.annonce(PLANNING, {1})
-        self.assertTrue(texte.startswith(f"<@{notif.MEMBRES['Saban']}>, à toi : commit n°2 `fix(b)"))
-        self.assertIn("\nID=bbbbbbb\n", texte)
+        self.assertEqual(texte, f"<@{notif.MEMBRES['Saban']}>, c'est à toi : commit n°2")
         self.assertEqual(notif.annonce(PLANNING, {1, 2, 3}), notif.FIN)
 
 

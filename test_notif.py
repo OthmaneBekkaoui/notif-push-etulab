@@ -56,6 +56,7 @@ class Execution(unittest.TestCase):
 
         def fausse_api(methode, chemin, corps=None):
             if methode == "POST":
+                self.assertEqual(chemin, f"/channels/{notif.SALON_PING}/messages")
                 envois.append(corps["content"])
                 return {}
             if chemin == "/users/@me":

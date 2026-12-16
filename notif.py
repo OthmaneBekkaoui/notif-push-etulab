@@ -12,7 +12,8 @@ import urllib.request
 from pathlib import Path
 
 API = "https://discord.com/api/v10"
-SALON = "1578041114160791723"
+SALON_PUSH = "1578041114160791723"  # lu : notification-push-etulab
+SALON_PING = "1582778474408706058"  # écrit : a-toi
 USER_AGENT = "DiscordBot (https://github.com, 1.0) notif-planning"
 DOSSIER = Path(__file__).resolve().parent
 PLANNING = DOSSIER / "planning.csv"
@@ -115,7 +116,7 @@ def annonce(planning, faits):
 
 def poster(contenu):
     mentions = [i for i in MEMBRES.values() if f"<@{i}>" in contenu]
-    api("POST", f"/channels/{SALON}/messages",
+    api("POST", f"/channels/{SALON_PING}/messages",
         {"content": contenu, "allowed_mentions": {"parse": [], "users": mentions}})
 
 
@@ -123,7 +124,7 @@ def nouveaux_messages(apres):
     """Tous les messages postérieurs à `apres`, du plus ancien au plus récent."""
     messages = []
     while True:
-        page = api("GET", f"/channels/{SALON}/messages?after={apres}&limit=100")
+        page = api("GET", f"/channels/{SALON_PUSH}/messages?after={apres}&limit=100")
         page.sort(key=lambda m: int(m["id"]))
         messages += page
         if len(page) < 100:
@@ -150,7 +151,7 @@ def executer(dry_run=False):
         return
 
     if depart is None:
-        dernier = api("GET", f"/channels/{SALON}/messages?limit=1")
+        dernier = api("GET", f"/channels/{SALON_PUSH}/messages?limit=1")
         etat = {
             "faits": [int(l["N°"]) for l in planning if l["Fait"].strip() == "Yes"],
             "dernier_message": dernier[0]["id"] if dernier else "0",

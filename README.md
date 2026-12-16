@@ -1,7 +1,7 @@
 # Notifications du planning de commits
 
 Toutes les 5 minutes, GitHub Actions lit le salon `notification-push-etulab`, marque faits
-les commits dont le message apparaît dans les embeds, puis mentionne la personne suivante.
+les commits dont le message apparaît dans les embeds, puis mentionne la personne suivante dans `a-toi`.
 Rien n'est fait sur etulab.
 
 ## Mise en place
